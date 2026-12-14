@@ -1,0 +1,10 @@
+*.ply
+*.pth
+*.pt
+__pycache__/
+*.egg-info/
+outputs/
+data/
+experiments/
+*.pyc
+.DS_Store
