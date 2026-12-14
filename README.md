@@ -9,7 +9,7 @@
 </p>
 
 > Team project for **EEE 515 Machine Vision & Pattern Recognition**, Arizona State University (Spring 2026).
-> **Aadya Bubber · Divyaraj Nakum · Gerald Bowers · Suyash Dhir.** Original team repository: [suyash-asu/sparse-lang-3dgs](https://github.com/suyash-asu/sparse-lang-3dgs). Slides: [docs/EEE515_Final_Presentation.pdf](docs/EEE515_Final_Presentation.pdf)
+> **Aadya Bubber · Divyaraj Nakum · Gerald Bowers · Suyash Dhir.** Slides: [docs/EEE515_Final_Presentation.pdf](docs/EEE515_Final_Presentation.pdf)
 
 ---
 
