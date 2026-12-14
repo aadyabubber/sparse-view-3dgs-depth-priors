@@ -1,0 +1,6 @@
+numpy
+plyfile
+opencv-python
+torch
+timm          # needed by MiDaS DPT-Large via torch.hub
+pytest        # for tests/
