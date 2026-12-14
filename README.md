@@ -137,15 +137,6 @@ Data: the Tanks & Temples *truck* and *train* scenes in COLMAP format (the versi
 - Evaluated on two scenes. The 3-view setting has high variance (few held-out views).
 - Next: **adaptive fusion** of SfM and depth-lifted points to keep the gain beyond 6 views, metric-depth models (Depth Anything, ZoeDepth), and combining this init with training-time depth losses (DNGaussian, FSGS).
 
-## Team & contributions
-
-| Member | Primary role |
-|---|---|
-| Suyash Dhir | Depth-lifting pipeline, scale alignment, back-projection, PLY export, 3DGS integration |
-| **Aadya Bubber** | **Literature review, introduction, LangSplat pipeline and semantic evaluation (Hypothesis 2), citations** |
-| Divyaraj Nakum | View subsampling pipeline, method section, equation derivations, figures |
-| Gerald Bowers | Experimental design, preliminary results, 12-view degradation analysis, paper editing |
-
 ## Built on
 
 [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting) (Kerbl et al., 2023) · [MiDaS / DPT](https://github.com/isl-org/MiDaS) (Ranftl et al.) · [COLMAP](https://colmap.github.io/) · [LangSplat](https://github.com/minghanqin/LangSplat) (Qin et al., CVPR 2024) · [Tanks and Temples](https://www.tanksandtemples.org/)
